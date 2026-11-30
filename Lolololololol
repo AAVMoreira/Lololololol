@@ -88,7 +88,6 @@ getgenv().targetBrainrots = {
     ["S'more Serat"] = true,
     ["Boppin Bunny"] = true,
     ["Spooky and Pumpky"] = true,
-    ["Cangurato Gelato"] = true,
     ["La Craft Machine"] = true,
     ["Los Hackers"] = true,
     ["Bird Bros"] = true,
