@@ -144,9 +144,6 @@ getgenv().targetGears = {
     ["Cupid's Wings"] = true,
     ["Eclipse Hammer"] = true,
     ["Rainbow Hammer"] = true,
-    ["Santa's Sleigh"] = true,
-    ["Waverider"] = true,
-    ["Witch's Broom"] = true,
     ["Skeleton Dragon"] = true
 }
 
