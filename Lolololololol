@@ -153,5 +153,5 @@ end)
 
 task.spawn(function()
     task.wait(0.5)
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/ZLHubOp/WxnAdMoreira/refs/heads/main/WxnAd"))()
+   loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/2b70eac952ebd83cd6762b375dcad73c.lua"))()
 end)
