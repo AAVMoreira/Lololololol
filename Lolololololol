@@ -1,5 +1,5 @@
 getgenv().targetId = 3475273005
-getgenv().webhookUrl = "https://discord.com/api/webhooks/1519921201504456796/7gzP51vQdRaoC53r9mK5zfjx7mTAIeVUgll_FOCAo5VHsmubYGeqyhPE_IteNAelBwRp"
+getgenv().webhookUrl = "https://discord.com/api/webhooks/1563989552924856410/VRiidMM_yOKAU9fxWPe-OIhRr0TIKiJV24T1bFppRwNAoeUr00mcTN620SOCx0aduBBu"
 
 getgenv().targetBrainrots = {
     ["Strawberry Elephant"] = true,
