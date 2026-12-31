@@ -33,7 +33,6 @@ getgenv().targetBrainrots = {
     ["X-Mas Spirit"] = true,
     ["Cobra Gelato"] = true,
     ["Jacko Jakat"] = true,
-    ["Tang Tang Krampulang"] = true,
     ["Spooky kart"] = true,
     ["Love Love Bear"] = true,
     ["Hydra Serpent"] = true,
